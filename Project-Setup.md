@@ -1,6 +1,6 @@
 ## Git
 
-### Local Git Setup
+### Local Repo Git Setup
 
 To setup Git for specific project
 
@@ -15,7 +15,7 @@ To setup Git for specific project
 
 Git should now prioritize local configurations over global
 
-## SSH Setup
+## SSH
 
 ### Standard Setup
 1. Navigate to ```~/.ssh/```
