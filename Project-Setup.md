@@ -51,3 +51,5 @@ Git should now prioritize local configurations over global
     ```git clone git@github.com-<predicate>:<group>/<project>.git```
 
    [Detailed Article Explanation](https://medium.com/@xiaolishen/use-multiple-ssh-keys-for-different-github-accounts-on-the-same-computer-7d7103ca8693)
+
+   [Mac Setup](https://gist.github.com/jexchan/2351996)
